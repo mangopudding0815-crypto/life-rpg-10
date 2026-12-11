@@ -1,0 +1,1 @@
+const ACH=[{name:"✈️初旅行",check:l=>l.filter(x=>x.c==="旅行").length>=1},{name:"⚽フットサル継続者",check:l=>l.filter(x=>x.c==="フットサル").length>=10},{name:"🏟マンチェスター巡礼者",check:l=>l.some(x=>x.t.includes("マンチェスター"))}];
